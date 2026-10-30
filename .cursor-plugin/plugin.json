@@ -1,0 +1,38 @@
+{
+  "name": "adplug-google-ads",
+  "displayName": "AdPlug: Google Ads",
+  "version": "1.0.0",
+  "description": "Safely connect Google Ads to Grok, Grok Bot and Cursor, so your agent can check campaigns, audit search terms, research keywords and make the changes you approve. Built for PPC specialists, agencies and in-house teams.",
+  "author": {
+    "name": "AdPlug",
+    "email": "support@adplug.app"
+  },
+  "publisher": "MEANDATA IT SRL",
+  "homepage": "https://adplug.app/integrations/google-ads",
+  "repository": "https://github.com/adplug-app/adplug-google-ads-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "adplug",
+    "google-ads",
+    "google-adwords",
+    "gaql",
+    "mcc",
+    "ppc",
+    "paid-search",
+    "search-terms",
+    "negative-keywords",
+    "keyword-planner",
+    "performance-max",
+    "ad-reporting",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "advertising",
+    "marketing",
+    "ppc",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
