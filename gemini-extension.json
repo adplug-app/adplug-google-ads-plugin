@@ -1,0 +1,12 @@
+{
+  "name": "google-ads-by-adplug",
+  "version": "1.0.0",
+  "description": "Manage and optimise Google Ads from a chat. Find the search terms wasting your spend, research keywords, see why a campaign isn't serving and make the changes you approve.",
+  "mcpServers": {
+    "adplug-google-ads": {
+      "type": "http",
+      "url": "https://api.adplug.app/mcp/google-ads"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
